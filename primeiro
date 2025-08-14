@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jurassic World Franchise — Página de Produto</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <style>
+    :root{--green:#35d08a;--line:#223;--panel:#0f1218;--bg:#0b0d12;--muted:#9fb0c3;--text:#eef2f6}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto;color:var(--text);background:radial-gradient(1200px 400px at 50% -10%,rgba(53,208,138,.15),transparent),linear-gradient(180deg,var(--bg),#0e1117)}
+    header{position:relative;border-bottom:1px solid var(--line);background:url('https://i.ibb.co/NgNqKn0F/Apresenta-o-Simples-B-sica-Digitalismo-Preto-Verde-3.png') center/cover no-repeat;height:300px}
+    .hero{max-width:1100px;margin:0 auto;padding:0;display:flex;align-items:center;justify-content:center;height:100%}
+    main{max-width:1100px;margin:0 auto;padding:24px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 12px 40px rgba(0,0,0,.25);margin:18px 0}
+    h2{margin:0 0 10px}
+    ul{margin:0;padding-left:18px}
+    li{margin:6px 0}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+    .figure{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0b0f15}
+    .figure img{width:100%;display:block}
+    details{border:1px solid var(--line);border-radius:12px;background:#0c1118;padding:12px;margin:10px 0}
+    footer{color:var(--muted);font-size:12px;padding:28px 0 60px;text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero"></div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Visão Geral</h2>
+      <p>Pressione o botão de início, aguarde o caminhão voltar à base e empurre-o subindo a pista. Você ganha ingressos conforme o ponto em que o caminhão para; alcançar a marca <em>BIGWIN!</em> concede o bônus. O tema reproduz a experiência de fuga da ilha com dinossauros perseguindo veículos. São <strong>duas estações de jogo</strong>, com o jogador empurrando o caminhão diretamente (sem alavancas). Gráficos e sons detalhados reforçam a imersão. 100% skill game.</p>
+      <ul>
+        <li><strong>Jogadores:</strong> 1–2</li>
+        <li><strong>Categoria:</strong> Redemption / Habilidade</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Especificações</h2>
+      <ul>
+        <li><strong>Dimensões (L × P × A):</strong> 1.385 × 3.025 × 2.163 mm (55" × 119" × 85")</li>
+        <li><strong>Peso do produto:</strong> 630 kg (1.389 lb)</li>
+        <li><strong>Potência:</strong> 400 W</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Galeria</h2>
+      <div class="gallery">
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/product/global_63c4ecde73fa4.png" alt="Foto 1" loading="lazy"></figure>
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/product/eng_635b8a157165e.png" alt="Foto 2" loading="lazy"></figure>
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/product/eng_635b899e5b27f.png" alt="Foto 3" loading="lazy"></figure>
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/product/eng_635b899e90ab1.png" alt="Foto 4" loading="lazy"></figure>
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/product/eng_635b89a058b43.png" alt="Foto 5" loading="lazy"></figure>
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/gallery/eng_633293b2ce5a2.jpg" alt="Foto 6" loading="lazy"></figure>
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/gallery/eng_633293b2ee6cc.jpg" alt="Foto 7" loading="lazy"></figure>
+        <figure class="figure"><img src="https://www.andamiro.com/data/renewal/gallery/eng_633293b3256ae.jpg" alt="Foto 8" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>FAQ</h2>
+      <details><summary>Exigências elétricas</summary>
+        <p>Alimentação 110/220 V, 50/60 Hz, consumo de 400 W.</p>
+      </details>
+      <details><summary>Manutenção preventiva</summary>
+        <p>Limpeza de pista e sensores; conferir trilhos e mini caminhões; checar LEDs e displays.</p>
+      </details>
+      <details><summary>Pagamentos / tickets</summary>
+        <p>Compatível com tickets e integração com soluções cashless (cartão/QR), conforme configuração local.</p>
+      </details>
+    </section>
+
+    <footer>
+      Referências à empresa vendedora foram removidas conforme solicitado.
+    </footer>
+  </main>
+</body>
+</html>
